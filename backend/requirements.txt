@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+faiss-cpu
+pymupdf
+python-dotenv
+requests
+rank-bm25
+numpy
+tqdm
+colorlog
+pydantic
+rapidfuzz
+pageindex
+mysql-connector-python

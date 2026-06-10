@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Vector index
+generated_index/
+
+# Environment
+.venv/
+
+# Data folder - keep the directory but ignore its contents
+backend/data/*
+!backend/data/.gitkeep
+
+# VS Code
+.vscode/
+
+# Frontend
+frontend/node_modules/
+
+# OS files
+.DS_Store
+
+# FAISS / vector DB
+*.faiss
+*.pkl
+*.index
